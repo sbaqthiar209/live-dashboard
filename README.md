@@ -242,9 +242,6 @@ Deploy with `netlify deploy --prod`. To run the browser tests against a deployed
 
 ## Known limitations
 
-- On the Netlify free plan, the host injects a badge script. The security policy blocks it, which
-  logs two Trusted Types messages on the hosted site. Local runs are clean, and the policy is not
-  relaxed to accommodate it.
 - The data source is simulated unless a WebSocket address is configured.
 - No history or replay: events sent while disconnected are not recovered.
 - No sign-in or roles.
