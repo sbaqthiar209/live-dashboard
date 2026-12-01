@@ -5,6 +5,8 @@ the trend of a key metric, the latest events, and whether the feed is actually w
 
 Built with React 19, TypeScript and Vite.
 
+**Live demo:** <https://sovereign-live-dashboard.netlify.app>
+
 ## Run it
 
 Requires Node.js 22.12 or newer (Node 24 is used in CI, see `.nvmrc`).
@@ -235,8 +237,14 @@ Each was found by a test or by inspecting the running console, then verified aft
 `netlify.toml` holds the build settings. If `VITE_STREAM_URL` is set at build time, that host is
 added to the policy automatically.
 
+Deploy with `netlify deploy --prod`. To run the browser tests against a deployed site:
+`BASE_URL=https://sovereign-live-dashboard.netlify.app npm run test:e2e`.
+
 ## Known limitations
 
+- On the Netlify free plan, the host injects a badge script. The security policy blocks it, which
+  logs two Trusted Types messages on the hosted site. Local runs are clean, and the policy is not
+  relaxed to accommodate it.
 - The data source is simulated unless a WebSocket address is configured.
 - No history or replay: events sent while disconnected are not recovered.
 - No sign-in or roles.
