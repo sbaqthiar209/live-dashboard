@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "id": "perimeter-gateway",
+      "name": "Perimeter gateway",
+      "description": "Entry points around protected sites"
+    },
+    {
+      "id": "access-control",
+      "name": "Access control",
+      "description": "Badges, doors and checkpoints"
+    },
+    {
+      "id": "payment-screening",
+      "name": "Payment screening",
+      "description": "Checks on payment transactions"
+    },
+    {
+      "id": "identity-risk",
+      "name": "Identity risk",
+      "description": "Identity verification and account risk"
+    },
+    {
+      "id": "pipeline-north",
+      "name": "Northern pipeline",
+      "description": "Pressure and valve telemetry"
+    },
+    {
+      "id": "power-grid",
+      "name": "Power grid",
+      "description": "Substation status"
+    },
+    {
+      "id": "iot-field-hub",
+      "name": "Field sensor hub",
+      "description": "Environmental sensors in the field"
+    },
+    {
+      "id": "traffic-sensors",
+      "name": "Traffic sensors",
+      "description": "Road and crowd flow sensors"
+    },
+    {
+      "id": "api-gateway",
+      "name": "API gateway",
+      "description": "Requests to platform services"
+    },
+    {
+      "id": "data-platform",
+      "name": "Data platform",
+      "description": "Data processing services"
+    }
+  ]
+}
